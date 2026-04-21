@@ -1,0 +1,15 @@
+{
+  "_yorum": "Dosya adlarını burada clips ve kelimemiz_* ile eşlersiniz; ne zaman çalacağı main.py'de clip_id ile sabittir. intro: oyun başlarken. kelimemiz: her kelime turunda (önce kelimemiz_prefix varsa, sonra kelime sesi; kelime dosyası adı kelimemiz_template, varsayılan {kelime}.mp3). seni_duyamadim: mikrofon sonrası algı yok/boş. dogru_cevap: doğru telaffuz. yanlis_cevap: yanlış telaffuz. tum_kelimeler: tur bitti, hata yok. ikinci_tur: 1. turda hata vardı, 2. tur öncesi. oyun_bitti: 2. tur sonunda hâlâ yanlışlar vardı. clips'te anahtar yoksa speech.py {clip_id}.mp3 dener.",
+  "directory": "Assets/ses_dosyalari",
+  "clips": {
+    "intro": "kelime_bahçem_intro_voice_message.mp3",
+    "seni_duyamadim": "Seni duyamadım. Lütfen kelimeyi tekrar söyler misin?.mp3",
+    "dogru_cevap": "Çok güzel söyledin! Harikasın! Ağacımız büyüyor.mp3",
+    "yanlis_cevap": "Pek doğru görünmedi. Kelime sepete gidiyor, sonra tekrar deneyebilirsin..mp3",
+    "tum_kelimeler": "Harikasın, tüm kelimeleri tamamladın. Gerçekten çok iyi çalıştın!.mp3",
+    "ikinci_tur": "Şimdi yanlış söylediğin kelimeleri sadece bir kez daha soracağım. Seninle birlikte tekrar deneyebiliriz.mp3",
+    "oyun_bitti": "Oyun bitti. Benimle oynadığın için teşekkürler. Tekrar oynamak istersen başlat butonuna basman yeterli..mp3"
+  },
+  "kelimemiz_prefix": "Kelimemiz.mp3",
+  "kelimemiz_template": "{kelime}.mp3"
+}

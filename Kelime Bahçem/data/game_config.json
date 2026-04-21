@@ -1,0 +1,199 @@
+{
+  "intro_voice_message": "Merhaba! Kelime Bahçem oyununa hoşgeldin! Ben senin minik yardımcınım. Bugün birlikte çok eğlenceli bir oyun oynayacağız. Sana kelimeler söyleyeceğim, sen de cevap vermek için sağ alttaki mikrofon simgesine tıklayıp konuşacaksın. Eğer doğru cevabı verirsen, ağacımız büyüyecek ve bir sonraki kelimeye geçeceğiz. Eğer yanlış cevap verirsen hiç üzülme, çünkü kelimemizi sepete atıp ağacımızı büyütmek için tekrar kelimemizi söylemeyi deneyeceğiz. Haydi başlayalım!",
+  "words": [
+    "patates",
+    "pasta",
+    "lapa",
+    "ıspanak",
+    "dolap",
+    "kitap",
+    "kamyon",
+    "kaplumbağa",
+    "baykuş",
+    "takvim",
+    "balık",
+    "salıncak",
+    "tabaka",
+    "timsah",
+    "çatal",
+    "kahvaltı",
+    "ceket",
+    "emanet"
+  ],
+  "word_image_location": {
+    "balık": [
+      "k sesi",
+      "sonda"
+    ],
+    "baykuş": [
+      "k sesi",
+      "ortada"
+    ],
+    "ceket": [
+      "t sesi",
+      "sonda"
+    ],
+    "dolap": [
+      "p sesi",
+      "sonda"
+    ],
+    "emanet": [
+      "t sesi",
+      "sonda"
+    ],
+    "kahvaltı": [
+      "t sesi",
+      "ortada"
+    ],
+    "kamyon": [
+      "k sesi",
+      "başta"
+    ],
+    "kaplumbağa": [
+      "k sesi",
+      "başta"
+    ],
+    "kitap": [
+      "p sesi",
+      "sonda"
+    ],
+    "lapa": [
+      "p sesi",
+      "ortada"
+    ],
+    "pasta": [
+      "p sesi",
+      "başta"
+    ],
+    "patates": [
+      "p sesi",
+      "başta"
+    ],
+    "salıncak": [
+      "k sesi",
+      "sonda"
+    ],
+    "tabaka": [
+      "t sesi",
+      "başta"
+    ],
+    "takvim": [
+      "k sesi",
+      "ortada"
+    ],
+    "timsah": [
+      "t sesi",
+      "başta"
+    ],
+    "çatal": [
+      "t sesi",
+      "ortada"
+    ],
+    "ıspanak": [
+      "p sesi",
+      "ortada"
+    ]
+  },
+  "special_matches": {
+    "baykuş": [
+      "bay kuş"
+    ],
+    "kaplumbağa": [
+      "baba"
+    ],
+    "lapa": [
+      "lafa"
+    ]
+  },
+  "ui": {
+    "tree_grow_duration_ms": 650,
+    "basket_throw_duration_ms": 800,
+    "basket_throw_end_scale": 0.42,
+    "button_pulse_scale": 1.12,
+    "button_pulse_duration_ms": 220,
+    "sepet_display_size": [
+      100,
+      100
+    ],
+    "sepet_position_as_center": true,
+    "sepet_positions": [
+      [
+        399,
+        358
+      ],
+      [
+        779,
+        311
+      ],
+      [
+        445,
+        558
+      ]
+    ],
+    "p_sesi_sepet_index": 0,
+    "k_sesi_sepet_index": 1,
+    "t_sesi_sepet_index": 2,
+    "p_bahce_agac_midbottom": [
+      [
+        271,
+        295
+      ],
+      [
+        359,
+        295
+      ],
+      [
+        436,
+        266
+      ]
+    ],
+    "k_bahce_agac_midbottom": [
+      [
+        850,
+        261
+      ],
+      [
+        943,
+        271
+      ],
+      [
+        1030,
+        286
+      ]
+    ],
+    "t_bahce_agac_midbottom": [
+      [
+        574,
+        474
+      ],
+      [
+        654,
+        501
+      ],
+      [
+        764,
+        496
+      ]
+    ],
+    "tabela_display_size": [
+      90,
+      110
+    ],
+    "tabela_p_sesi_midbottom": [
+      609,
+      307
+    ],
+    "tabela_k_sesi_midbottom": [
+      992,
+      416
+    ],
+    "tabela_t_sesi_midbottom": [
+      643,
+      661
+    ],
+    "word_picture_topleft": [
+      490,
+      -15
+    ]
+  }
+}

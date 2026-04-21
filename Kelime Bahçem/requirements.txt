@@ -1,0 +1,6 @@
+# Oyun
+pygame>=2.5.0
+mutagen>=1.47
+
+# Yönetim paneli — Harita önizleme sekmesi
+Pillow>=10.0.0
